@@ -154,6 +154,6 @@ cv2.destroyAllWindows()
 ```
 
 ## Output
-<img width="640" height="480" alt="Workshop 2 - Object Detection_screenshot_19 08 2026" src="https://github.com/user-attachments/assets/c4cb9323-af46-4cfd-bbdf-fae4f2a9165a" />
+<img width="593" height="436" alt="image" src="https://github.com/user-attachments/assets/559d80af-b68a-4fbc-b580-8cec9870cfe8" />
 
 
